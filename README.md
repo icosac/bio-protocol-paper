@@ -6,7 +6,7 @@ Scripts file for the "High content in vitro survival assay of cortical neurons" 
 
 - [High content in vitro survival assay of cortical neurons](#high-content-in-vitro-survival-assay-of-cortical-neurons)
   - [Index](#index)
-  - [Directory structure](#directory-structure)
+  - [Repository structure](#repository-structure)
   - [Installing Python](#installing-python)
     - [Windows](#windows)
     - [macOS](#macos)
@@ -20,7 +20,7 @@ Scripts file for the "High content in vitro survival assay of cortical neurons" 
   - [Disclaimer](#disclaimer)
   - [License](#license)
 
-## Directory structure
+## Repository structure
 
 The repository contains the following files and folders:
 - `README.md`: This file, containing instructions for installation and usage.
@@ -31,6 +31,8 @@ The repository contains the following files and folders:
   - `Survival_analysis_no_loop.py`: Fiji macro for testing and fine-tuning detection parameters on a single concatenated image.
   - `Survival_analysis_loop.py`: Fiji macro for batch processing multiple concatenated images for survival analysis.
 - `LICENSE`: The GNU General Public License v3.0 under which this project is licensed.
+
+In the following sections, you will find detailed instructions on how to install the necessary software and run the provided scripts and macros. The scripts will be referred to by their names as listed above, although they can be found in the `scripts/` folder.
 
 ## Installing Python
 
