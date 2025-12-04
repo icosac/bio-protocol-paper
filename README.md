@@ -6,16 +6,31 @@ Scripts file for the "High content in vitro survival assay of cortical neurons" 
 
 - [High content in vitro survival assay of cortical neurons](#high-content-in-vitro-survival-assay-of-cortical-neurons)
   - [Index](#index)
+  - [Directory structure](#directory-structure)
   - [Installing Python](#installing-python)
     - [Windows](#windows)
     - [macOS](#macos)
     - [Ubuntu](#ubuntu)
+  - [Installing Fiji](#installing-fiji)
   - [Running the folder script](#running-the-folder-script)
   - [Image preprocessing](#image-preprocessing)
   - [Cell Survival Analysis](#cell-survival-analysis)
     - [survival\_analysis\_no\_loop.py](#survival_analysis_no_looppy)
     - [survival\_analysis\_loop.py](#survival_analysis_looppy)
   - [Disclaimer](#disclaimer)
+  - [License](#license)
+
+## Directory structure
+
+The repository contains the following files and folders:
+- `README.md`: This file, containing instructions for installation and usage.
+- `images/`: A folder containing images used in this README for illustration purposes.
+- `scripts/`: A folder containing the Python scripts and Fiji macros used for image reordering, preprocessing, and survival analysis.
+  - `reorder_starting_from_tx.py`: Python script to reorder images in folders starting from a specific treatment.
+  - `Survival_preprocessing.ijm`: Fiji macro for preprocessing images before analysis.
+  - `Survival_analysis_no_loop.py`: Fiji macro for testing and fine-tuning detection parameters on a single concatenated image.
+  - `Survival_analysis_loop.py`: Fiji macro for batch processing multiple concatenated images for survival analysis.
+- `LICENSE`: The GNU General Public License v3.0 under which this project is licensed.
 
 ## Installing Python
 
@@ -68,6 +83,15 @@ You can install Python 3.13 on Ubuntu by following these steps:
    ```sudo apt update```
 6. Install Python 3.13 by running the command:
    ```sudo apt install -y python3.13```
+
+## Installing Fiji
+
+The software used to analyze the acquired images is the open-source platform Fiji (Fiji Is Just ImageJ), which can be installed from the official Fiji website at [Fiji.sc](https://fiji.sc/).      
+
+Fiji is distributed as a portable application, so you don't need to run an installer. Simply download the archive, extract it to a folder of your choice, and run the "Fiji" executable inside the extracted folder.
+
+<strong>IMPORTANT NOTE:</strong> if you are installing Fiji on Windows, it is strongly recommended to place the Fiji.app folder within your user directory (e.g., `C:\Users\[your name]\Fiji.app`) instead of system-wide locations like `C:\Program Files`. Storing the Fiji.app folder in protected directories may prevent it from updating, as Windows restricts write permissions in those areas.
+
 
 ## Running the folder script
 
@@ -220,3 +244,7 @@ After the validation of the detection settings, the “survival_analysis_loop”
 ## Disclaimer
 
 No responsibility is assumed by the author for any damage caused by following these instructions. Follow at your own risk.
+
+## License
+
+This project is licensed under the GNU General Public License v3.0. See `LICENSE` for the full text.
